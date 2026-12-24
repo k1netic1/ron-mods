@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설치법 · RON MODS</title>
+<meta name="description" content="레디 오어 낫 게임 폴더 찾기, 모드 풀기, UE4SS 설치, 안 될 때 볼 것.">
+<meta name="theme-color" content="#1b1f25">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ron-mods.vercel.app/install/">
+<link rel="alternate" hreflang="ko" href="https://ron-mods.vercel.app/install/">
+<link rel="alternate" hreflang="en" href="https://ron-mods.vercel.app/en/install/">
+<link rel="alternate" hreflang="x-default" href="https://ron-mods.vercel.app/en/install/">
+<meta property="og:title" content="설치법 · RON MODS">
+<meta property="og:description" content="레디 오어 낫 게임 폴더 찾기, 모드 풀기, UE4SS 설치, 안 될 때 볼 것.">
+<meta property="og:image" content="https://ron-mods.vercel.app/assets/img/korean-school-card.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/font/korean.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=b4b887c261">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 가기</a>
+<header class="bar"><div class="wrap">
+<a class="brand" href="/">RON MODS</a>
+<nav aria-label="주 메뉴"><a href="/">모드</a><a href="/install/" aria-current="page">설치법</a><a href="/check/">파일 검사</a><a href="/safety/">안전</a><a href="/report/">버그 제보</a></nav><a class="lang" href="/en/install/" lang="en" hreflang="en">English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="get"><h1>설치법</h1><section><h2>게임 폴더 찾기</h2><ol class="steps"><li>스팀 라이브러리에서 Ready or Not을 오른쪽 클릭합니다.</li><li>관리, 로컬 파일 보기를 누릅니다.</li><li><code>Ready Or Not</code> 폴더가 열립니다. 안에 <code>ReadyOrNot</code>과 <code>Engine</code> 폴더가 보이면 맞습니다.</li></ol></section><section><h2>모드 넣기</h2><ol class="steps"><li>게임을 끕니다.</li><li>받은 zip을 오른쪽 클릭하고 압축 풀기를 누릅니다. 풀 자리로 위에서 연 <code>Ready Or Not</code> 폴더를 고릅니다.</li><li>폴더를 합칠지 물으면 예를 누릅니다.</li><li>게임을 켭니다.</li></ol><p>zip 안의 폴더가 게임 폴더와 똑같이 생겼습니다. 그래서 파일을 하나씩 옮길 필요가 없습니다.</p></section><section id="ue4ss"><h2>UE4SS 넣기</h2><p>RonCQB, 쿠루미 방패, 경찰특공대 옷 2026에 필요합니다. 스크립트를 게임에 연결해 주는 무료 도구이고, 이 사이트가 만든 것이 아닙니다. 나머지 모드에는 필요 없습니다.</p><ol class="steps"><li><a href="https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0" rel="noreferrer">UE4SS 공식 GitHub 페이지</a>에서 4.0.0판을 받습니다. 이 사이트의 모드도 이 판에서 시험했습니다.</li><li>이름이 z로 시작하는 zip은 개발자용입니다. 그것 말고 <code>UE4SS_v4.0.0.zip</code>을 고릅니다.</li><li>게임 폴더 안의 <code>ReadyOrNot\Binaries\Win64</code>에 풉니다.</li><li>그 자리에 <code>dwmapi.dll</code> 파일과 <code>ue4ss</code> 폴더가 있으면 끝입니다.</li></ol><p>UE4SS는 다른 팀이 만든 프로그램이고 dll 파일이 들어 있습니다. 공식 zip의 지문(SHA-256)은 <code>251ad0d1<wbr>381a2417<wbr>50e036f5<wbr>918cbf2b<wbr>5d7ec58e<wbr>bc608cb2<wbr>dd09d459<wbr>d0c81e45</code>입니다. <a href="/check/">파일 검사</a>에 놓아도 알려 줍니다.</p><p>UE4SS만 끄려면 <code>dwmapi.dll</code>의 이름을 바꿉니다. 이름을 되돌리면 다시 켜집니다.</p></section><section><h2>같이 깔 때</h2><ul><li>경찰특공대 옷 2026과 총기 부착물 21종은 BBA_KR 통합팩이 있어야 합니다.</li><li>파일 이름을 바꾸지 마세요. 이름이 읽는 순서를 정합니다.</li><li>MK18이나 GA416, 방탄복을 고치는 다른 모드와는 부딪칠 수 있습니다.</li></ul></section><section id="help"><h2>안 될 때</h2><ul><li>모드가 안 보이면 파일 자리부터 봅니다. 가장 흔한 실수는 <code>Ready Or Not</code> 폴더 안에 새 폴더가 하나 더 생긴 것입니다.</li><li>게임이 켜지다 꺼지면 마지막에 넣은 모드를 빼고 다시 켭니다.</li><li>게임 업데이트 뒤에는 모드가 안 맞을 수 있습니다. 새 판이 나올 때까지 빼 두세요.</li><li>UE4SS를 깐 뒤 까만 콘솔 창이 같이 뜨는 것은 정상입니다. <code>ue4ss\UE4SS-settings.ini</code>에서 <code>ConsoleEnabled</code>와 <code>GuiConsoleEnabled</code>를 0으로 바꾸면 안 뜹니다.</li><li>UE4SS를 깐 뒤로 게임이 튕기면 같은 파일에서 <code>bUseUObjectArrayCache</code>를 false로 바꿔 보세요. 모드를 시험한 PC도 이 값을 씁니다.</li><li>다 빼도 이상하면 스팀에서 Ready or Not의 속성, 설치된 파일, 무결성 검사를 돌립니다.</li><li>그래도 안 되면 <a href="/report/">버그를 제보해 주세요</a>.</li></ul></section></div>
+</main>
+<footer class="foot"><div class="wrap"><p>BBA가 만든 비공식 팬 사이트입니다. Ready or Not은 VOID Interactive의 게임이며 이 사이트와 관계없습니다.</p><p><a href="/legal/">개인정보와 저작권</a></p></div></footer>
+</body>
+</html>

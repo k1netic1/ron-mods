@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버그 제보 · RON MODS</title>
+<meta name="description" content="모드가 튕기거나 이상할 때 알려 주는 곳. 쓴 글과 기록 파일은 보내기 전까지 PC를 떠나지 않습니다.">
+<meta name="theme-color" content="#1b1f25">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ron-mods.vercel.app/report/">
+<link rel="alternate" hreflang="ko" href="https://ron-mods.vercel.app/report/">
+<link rel="alternate" hreflang="en" href="https://ron-mods.vercel.app/en/report/">
+<link rel="alternate" hreflang="x-default" href="https://ron-mods.vercel.app/en/report/">
+<meta property="og:title" content="버그 제보 · RON MODS">
+<meta property="og:description" content="모드가 튕기거나 이상할 때 알려 주는 곳. 쓴 글과 기록 파일은 보내기 전까지 PC를 떠나지 않습니다.">
+<meta property="og:image" content="https://ron-mods.vercel.app/assets/img/korean-school-card.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/font/korean.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=b4b887c261">
+<script type="module" src="/assets/js/report.js?v=33c2182b4b"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 가기</a>
+<header class="bar"><div class="wrap">
+<a class="brand" href="/">RON MODS</a>
+<nav aria-label="주 메뉴"><a href="/">모드</a><a href="/install/">설치법</a><a href="/check/">파일 검사</a><a href="/safety/">안전</a><a href="/report/" aria-current="page">버그 제보</a></nav><a class="lang" href="/en/report/" lang="en" hreflang="en">English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="get"><h1>버그 제보</h1><p class="line">칸을 채우면 제보 글을 만들어 줍니다. 보내기 전까지는 아무것도 이 PC를 떠나지 않습니다.</p>
+<p class="tip"><b>먼저 해 볼 것:</b> 문제가 난 모드와 그 모드에 필요한 것만 남기고 다시 켜 보세요. 다른 모드 때문인지 바로 알 수 있습니다. 설치가 문제라면 <a href="/install/#help">안 될 때</a>를 보세요.</p>
+<noscript><p>이 양식은 자바스크립트가 있어야 움직입니다. 아래를 복사해서 채워 보내도 됩니다.</p><pre>모드: 
+문제: 
+무슨 일이 있었나: 
+다시 생기게 하는 법: 
+같이 깐 모드: 
+게임 판 번호: </pre></noscript>
+<form data-report hidden novalidate autocomplete="off">
+<div class="field"><label for="mod">어떤 모드인가요?</label><select id="mod" name="mod"><option value="korean-school">레온고등학교 1.0</option><option value="ksou-2026">경찰특공대 옷 2026 1.0</option><option value="gun-parts">총기 부착물 21종 1.0</option><option value="roncqb">RonCQB 0.21</option><option value="bba-kr">BBA_KR 통합팩 1.0</option><option value="kurumi-shield">쿠루미 방패 11</option><option value="site">사이트</option></select></div>
+<fieldset class="chips field"><legend>어떤 문제인가요?</legend><label><input type="radio" name="what" value="crash" checked><span>게임이 꺼짐</span></label><label><input type="radio" name="what" value="missing"><span>모드가 안 보임</span></label><label><input type="radio" name="what" value="wrong"><span>이상하게 움직임</span></label><label><input type="radio" name="what" value="install"><span>설치가 안 됨</span></label><label><input type="radio" name="what" value="site"><span>사이트나 광고 문제</span></label></fieldset>
+<div class="field"><label for="story">무슨 일이 있었나요?</label><p id="story-hint">무엇을 하다가, 무엇이 보였는지 적어 주세요.</p><textarea id="story" name="story" rows="5" required aria-describedby="story-hint story-err"></textarea><p class="err" id="story-err" role="alert" hidden>무슨 일이 있었는지 한 줄이라도 적어 주세요.</p></div>
+<div class="field"><label for="steps">어떻게 하면 다시 생기나요? <span>(없어도 됨)</span></label><p id="steps-hint">몰라도 됩니다. 알면 맵 이름과 순서를 적어 주세요.</p><textarea id="steps" name="steps" rows="3" aria-describedby="steps-hint"></textarea></div>
+<div class="pair"><div class="field"><label for="others">같이 깐 다른 모드 <span>(없어도 됨)</span></label><input id="others" name="others" type="text"></div><div class="field"><label for="build">게임 판 번호 <span>(없어도 됨)</span></label><input id="build" name="build" type="text" placeholder="155543"></div></div>
+<div class="field"><label for="log">기록 파일 <span>(없어도 됨)</span></label><p id="log-hint">게임 폴더의 <code>ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log</code>. 게임이 꺼진 직후의 파일이 가장 좋습니다. 마지막 120줄만 씁니다.</p><input id="log" name="log" type="file" accept=".log,.txt" aria-describedby="log-hint"></div>
+<section><h2>만들어진 제보 글</h2><p>보내기 전에 한 번 읽어 보세요. 윈도우 사용자 이름, 이메일, 스팀 ID는 자동으로 가립니다.</p><pre data-out tabindex="0" aria-label="만들어진 제보 글"></pre><p class="masked" data-masked role="status"></p>
+<div class="send"><a class="btn plain" data-github href="https://github.com/k1netic1/ron-mods/issues/new" target="_blank" rel="noopener noreferrer">GitHub에 올리기</a><button class="btn quiet" type="button" data-copy>글 복사하기</button></div>
+<p class="done" data-done role="status"></p><p class="small">GitHub에 올린 글은 누구나 볼 수 있고, GitHub 계정이 필요합니다.</p></section>
+</form></div>
+<script type="application/json" id="report">{"mods":{"korean-school":"레온고등학교 1.0","ksou-2026":"경찰특공대 옷 2026 1.0","gun-parts":"총기 부착물 21종 1.0","roncqb":"RonCQB 0.21","bba-kr":"BBA_KR 통합팩 1.0","kurumi-shield":"쿠루미 방패 11","site":"사이트"},"github":"https://github.com/k1netic1/ron-mods","mail":"","say":{"mod":"모드","kind":"문제","story":"무슨 일이 있었나","steps":"다시 생기게 하는 법","others":"같이 깐 모드","build":"게임 판 번호","log":"기록","masked":"개인정보로 보이는 것 %개를 가렸습니다.","copied":"복사했습니다. 원하는 곳에 붙여 넣으세요.","copyFail":"복사하지 못했습니다. 위의 글을 끌어서 직접 복사해 주세요.","toGithub":"새 탭에서 GitHub이 열립니다. 글을 다 못 담았으면 붙여 넣으세요. 전체 글을 복사해 두었습니다.","toMail":"메일 프로그램이 열립니다. 글을 다 못 담았으면 붙여 넣으세요. 전체 글을 복사해 두었습니다.","pasteLog":"(기록이 길어서 빠졌습니다. 여기에 붙여 넣으면 전체 글이 들어갑니다.)","pasteAll":"(여기에 붙여 넣으세요. 전체 글이 복사되어 있습니다.)","kinds":{"crash":"게임이 꺼짐","missing":"모드가 안 보임","wrong":"이상하게 움직임","install":"설치가 안 됨","site":"사이트나 광고 문제"}}}</script>
+</main>
+<footer class="foot"><div class="wrap"><p>BBA가 만든 비공식 팬 사이트입니다. Ready or Not은 VOID Interactive의 게임이며 이 사이트와 관계없습니다.</p><p><a href="/legal/">개인정보와 저작권</a></p></div></footer>
+</body>
+</html>
