@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://ron-mods.vercel.app/sitemap.xml
