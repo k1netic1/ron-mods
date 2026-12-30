@@ -1,12 +1,13 @@
 # RON MODS
 
-Six Ready or Not mods by BBA, and the website that shares them.
-레디 오어 낫 모드 여섯 개와, 그 모드를 나누는 사이트입니다.
+Seven Ready or Not mods by BBA, and the website that shares them.
+레디 오어 낫 모드 일곱 개와, 그 모드를 나누는 사이트입니다.
 
 **Site / 사이트:** https://ron-mods.pages.dev
 
 | Mod | 모드 | Needs / 먼저 깔 것 |
 |---|---|---|
+| Korean National Assembly | 국회의사당 | - |
 | Leon High School | 레온고등학교 | - |
 | Korean Police SOU 2026 | 경찰특공대 옷 2026 | BBA_KR Pack, UE4SS |
 | 21 Gun Parts | 총기 부착물 21종 | BBA_KR Pack |
